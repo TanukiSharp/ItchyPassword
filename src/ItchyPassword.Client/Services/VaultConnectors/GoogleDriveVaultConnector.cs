@@ -112,16 +112,16 @@ public class GoogleDriveVaultConnector(
             Label = "Storage mode",
             Description = """
                 Choose where the vault file is stored in Google Drive.
-                - App data is hidden from the user and only accessible by ItchyPassword, it keeps your Drive clean but the file cannot be manually managed.
                 - User data stores the vault in a visible folder you choose, making it easy to find, but the user can accidentally break it.
+                - App data is hidden from the user and only accessible by ItchyPassword, it keeps your Drive clean but the file cannot be manually managed.
                 """,
             Kind = ConfigurationEntryKind.Dropdown,
-            DefaultValue = "appdata",
+            DefaultValue = "folder",
             StorageKey = "gdrive_storage_mode",
             Options =
             [
-                new DropdownOption("appdata", "App data"),
                 new DropdownOption("folder", "User data"),
+                new DropdownOption("appdata", "App data"),
             ],
         },
         new ConfigurationEntry
